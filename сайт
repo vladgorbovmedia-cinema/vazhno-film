@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ВАЖНО</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0b0b0b;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      font-size: 64px;
+      margin: 0 0 20px;
+      letter-spacing: 0.08em;
+    }
+
+    p {
+      max-width: 720px;
+      font-size: 22px;
+      line-height: 1.5;
+      color: #cfcfcf;
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div>
+      <h1>ВАЖНО</h1>
+      <p>Кинокомпания. Производство фильмов, сериалов, клипов и визуальных проектов.</p>
+    </div>
+  </section>
+</body>
+</html>
